@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Expo Navigator",
+    "slug": "expo-navigator",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/navtp.png",
+    "scheme": "exponavigator",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/navtp.png",
+        "backgroundImage": "./assets/images/navtp.png",
+        "monochromeImage": "./assets/images/navtp.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/navigator.jpg"
+    },
+
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
